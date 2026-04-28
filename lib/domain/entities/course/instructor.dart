@@ -1,0 +1,19 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+
+part 'instructor.freezed.dart';
+part 'instructor.g.dart';
+@freezed
+class Instructor with _$Instructor {
+  const factory Instructor({
+    required int id,
+    required String name,
+    required String role,
+    String? image,
+    String? bio,
+    required List<String> credentials,
+  }) = _Instructor;
+
+  factory Instructor.fromJson(Map<String, dynamic> json) =>
+      _$InstructorFromJson(json);
+}
